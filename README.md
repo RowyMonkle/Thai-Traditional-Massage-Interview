@@ -3,7 +3,7 @@
 > [!NOTE]
 > **This repository is for portfolio use only.** It is an overview of a real project, built from August to November 2026 for 261361 Software Engineering (Semester 1/2569) at Chiang Mai University.
 >
-> This page was put together with the help of Claude, based on the project's actual code and documents. The source code is not included because the work belongs to a client. The association's name and logo are removed, and the screenshots use demo data.
+> This page was put together with the help of Claude, based on the project's actual code and documents. It includes [selected code that I committed](code-samples/README.md). The rest stays private because the work belongs to a client. The screenshots use demo data.
 
 A Thai and English website that helps people find trusted massage shops, and helps the association manage its members, shops and news in one place.
 
@@ -16,9 +16,11 @@ A Thai and English website that helps people find trusted massage shops, and hel
 | **Team** | 5 students, working with a real client |
 | **Process** | Agile, with weekly Scrum sprints |
 | **Size** | 45 pages, 14 API modules and 29 database tables |
+| **Code samples** | [Approval flow, shop location, search and filters](code-samples/README.md) |
+| **Demo website** | [Open the demo](https://thai-traditional-medicine-association.vercel.app/), without shop data ([what works](#try-the-demo)) |
 | **Design portfolio** | [User flows, screens and design decisions](https://canva.link/oecgv3kny8wdeb9) |
 
-**Contents:** [Background](#background) · [How we worked](#how-we-worked) · [Users and access](#users-and-access) · [Features](#features) · [How the system works](#how-the-system-works) · [Problems we solved](#problems-we-solved) · [Architecture and data](#architecture-and-data) · [Team](#team) · [Next steps](#next-steps)
+**Contents:** [Background](#background) · [How we worked](#how-we-worked) · [Users and access](#users-and-access) · [Features](#features) · [How the system works](#how-the-system-works) · [Problems we solved](#problems-we-solved) · [Try the demo](#try-the-demo) · [Architecture and data](#architecture-and-data) · [Team](#team) · [My part](#my-part-and-how-to-check-it) · [Next steps](#next-steps)
 
 ## Background
 
@@ -158,6 +160,17 @@ If a membership ends, the shop and its items leave the public pages without anyo
 | Visitors include both Thai speakers and foreigners | Added a Thai and English switch | People can read the site in either language |
 | People of different ages found some screens hard to use | Made the text larger, the screens simpler and the form steps clearer | Forms are easier to follow |
 
+## Try the demo
+
+**[Open the demo website](https://thai-traditional-medicine-association.vercel.app/)**
+
+This is a copy of the project's website. It is **disconnected from the database on purpose**, because member shop information belongs to the association.
+
+- **What you can see:** the page layouts and the menus.
+- **What will not load:** shops, news and other member information. You will see an empty list or a message that loading failed. Signing in does not work either.
+
+For the same pages with demo data, see the [screenshots above](#features).
+
 ## Architecture and data
 
 ```mermaid
@@ -227,7 +240,7 @@ The numbers below come from the Git history of the private project repository, o
 | Worked across the project | 60 of the 201 commits, not counting merges, made from 3 to 12 October 2026 |
 | Planned the flows and designed the screens | Hand sketches, flows and final screens in the [design portfolio](https://canva.link/oecgv3kny8wdeb9). This work started in August, before the code, so it does not show in the commits |
 
-**Want to see the code?** The repository is private because the work belongs to a client. I can walk through my parts on a shared screen in an interview. For code that is open now, see [my commits in Jong-Pa!](https://github.com/RowyMonkle/269340-Pruet_WebDev/commits?author=RowyMonkle), a public ticket booking project.
+**Want to see the code?** Start with the [code samples](code-samples/README.md): nine files from the approval flow, shop location and search. For a full public repository, see [my commits in Jong-Pa!](https://github.com/RowyMonkle/269340-Pruet_WebDev/commits?author=RowyMonkle), a ticket booking project. I can also walk through my parts of the private repository on a shared screen in an interview.
 
 ## Next steps
 
