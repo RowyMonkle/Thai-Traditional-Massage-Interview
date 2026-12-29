@@ -214,6 +214,21 @@ Approvals are kept apart from the shop or item itself, so each review keeps its 
 | **Nannapat Chaipoon** ([FameNan](https://github.com/FameNan)) | Lead Developer (Full-Stack) | DevOps | Tech stack selection, core architecture, database design, integration, deployment |
 | **Patthaveekarn Khaekai** ([Patthaveekarn](https://github.com/Patthaveekarn)) | Developer / Tester | QA | Feature development, test case execution, bug tracking |
 
+## My part, and how to check it
+
+I am Natthakritta (RowyMonkle), the lead designer. I planned the user flows and designed the screens, then built much of the admin area and connected the front end in the final weeks.
+
+The numbers below come from the Git history of the private project repository, on its main branch.
+
+| What I did | Evidence |
+|---|---|
+| Built most of the admin area | I created 14 of its 16 pages, and wrote about 74% of the lines in the main admin API file (1,395 of 1,897) |
+| Built the location feature | All 159 lines of the service that reads a shop's position from a Google Maps link, and all 142 lines of the map helpers |
+| Worked across the project | 60 of the 201 commits, not counting merges, made from 3 to 12 October 2026 |
+| Planned the flows and designed the screens | Hand sketches, flows and final screens in the [design portfolio](https://canva.link/oecgv3kny8wdeb9). This work started in August, before the code, so it does not show in the commits |
+
+**Want to see the code?** The repository is private because the work belongs to a client. I can walk through my parts on a shared screen in an interview. For code that is open now, see [my commits in Jong-Pa!](https://github.com/RowyMonkle/269340-Pruet_WebDev/commits?author=RowyMonkle), a public ticket booking project.
+
 ## Next steps
 
 - More languages, such as Mandarin, Japanese and Korean
