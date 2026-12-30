@@ -235,7 +235,7 @@ The numbers below come from the Git history of the private project repository, o
 
 | What I did | Evidence |
 |---|---|
-| Built most of the admin area | I created 14 of its 16 pages, and wrote about 74% of the lines in the main admin API file (1,395 of 1,897) |
+| Built most of the admin area | After import the original design from Figma, I created 14 of its 16 pages, and wrote about 74% of the lines in the main admin API file. |
 | Built the location feature | All 159 lines of the service that reads a shop's position from a Google Maps link, and all 142 lines of the map helpers |
 | Worked across the project | 60 of the 201 commits, not counting merges, made from 3 to 12 October 2026 |
 | Planned the flows and designed the screens | Hand sketches, flows and final screens in the [design portfolio](https://canva.link/oecgv3kny8wdeb9). This work started in August, before the code, so it does not show in the commits |
