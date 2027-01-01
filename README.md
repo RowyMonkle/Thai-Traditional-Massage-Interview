@@ -240,7 +240,7 @@ The numbers below come from the Git history of the private project repository, o
 | Worked across the project | 60 of the 201 commits, not counting merges, made from 3 to 12 October 2026 |
 | Planned the flows and designed the screens | Hand sketches, flows and final screens in the [design portfolio](https://canva.link/oecgv3kny8wdeb9). This work started in August, before the code, so it does not show in the commits |
 
-**Want to see the code?** Start with the [code samples](code-samples/README.md): nine files from the approval flow, shop location and search. For a full public repository, see [my commits in Jong-Pa!](https://github.com/RowyMonkle/269340-Pruet_WebDev/commits?author=RowyMonkle), a ticket booking project. I can also walk through my parts of the private repository on a shared screen in an interview.
+**Want to see the code?** Start with the [code samples](code-samples/README.md): ten files from the approval flow, shop location, search and the contact buttons. For a full public repository, see [my commits in Jong-Pa!](https://github.com/RowyMonkle/269340-Pruet_WebDev/commits?author=RowyMonkle), a ticket booking project. I can also walk through my parts of the private repository on a shared screen in an interview.
 
 ## Next steps
 

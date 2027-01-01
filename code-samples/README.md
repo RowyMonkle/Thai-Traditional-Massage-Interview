@@ -1,6 +1,6 @@
 # Code samples
 
-These are parts of the real project that I ([RowyMonkle](https://github.com/RowyMonkle)) committed, copied without changes and kept at their original paths. They are for reading, so they do not run on their own.
+These are parts of the real project that I ([RowyMonkle](https://github.com/RowyMonkle)) committed, kept at their original paths. They are copied without changes, except for one [layout fix](#contact-buttons-on-phones) made after delivery. They are for reading, so they do not run on their own.
 
 The rest of the source code stays private because the work belongs to a client. Please do not reuse these files.
 
@@ -41,3 +41,9 @@ https://www.google.com/maps/place/X/@18.70,98.90,15z/data=!3d18.7883!4d98.9853
 | [catalogFilters.ts](frontend/lib/catalogFilters.ts) | Search that matches Thai and English names, and price and time ranges |
 | [useCatalogFilters.ts](frontend/hooks/useCatalogFilters.ts) | Keeps the filters in the page address, so a shared link opens the same results |
 | [categoryService.ts](backend/services/categoryService.ts) | Checks that each product or service has one to three categories of the right type |
+
+## Contact buttons on phones
+
+| File | What to look at |
+|---|---|
+| [shops/[id]/page.contact-buttons.excerpt.tsx](<frontend/app/shops/[id]/page.contact-buttons.excerpt.tsx>) | Call and LINE share a row when both labels fit, and each fills its own row when they do not. I fixed this in January 2027, after delivery, so it is not in the team repository |
